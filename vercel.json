@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "builds": [{ "src": "api/**/*.js", "use": "@vercel/node" }],
+  "routes": [
+    { "src": "/api/auth/signup", "dest": "/api/auth/signup.js" },
+    { "src": "/api/auth/signin", "dest": "/api/auth/signin.js" },
+    { "src": "/api/bookings", "dest": "/api/bookings/index.js" },
+    { "src": "/api/contact", "dest": "/api/contact/index.js" },
+    { "src": "/api/newsletter", "dest": "/api/newsletter/index.js" },
+    { "src": "/api/properties(.*)", "dest": "/api/properties/index.js" }
+  ]
+}
